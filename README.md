@@ -37,13 +37,11 @@ A batch pipeline that turns raw New York taxi trip files into clean, tested tabl
 
 ## Tools I use
 
-| | |
-|---|---|
-| **Languages** | Python, SQL, PySpark |
-| **Data engineering** | AWS Glue, Databricks, Delta Lake, Airflow |
-| **Cloud** | S3, Athena, AppFlow, Lake Formation, CloudWatch |
-| **Quality, BI and DevOps** | pytest, Tableau, Terraform, GitHub Actions |
-| **In my own projects** | Kafka, Debezium, Iceberg, dbt, Docker |
+- **Languages:** Python, SQL, PySpark
+- **Data engineering:** AWS Glue, Databricks, Delta Lake, Airflow
+- **Cloud:** S3, Athena, AppFlow, Lake Formation, CloudWatch
+- **Quality, BI and DevOps:** pytest, Tableau, Terraform, GitHub Actions
+- **In my own projects:** Kafka, Debezium, Iceberg, dbt, Docker
 
 ## Education
 
