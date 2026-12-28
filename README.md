@@ -1,25 +1,50 @@
-[![MasterHead](https://i.pinimg.com/originals/87/f3/f1/87f3f1425b217691da645e97dbb50d55.gif)](https://Akshatjain2003.io)
-<h1 align="center">Hi 👋, I'm Akshat Jain</h1>
-<img align="right" alt="Coding" width="400" src="https://i.pinimg.com/originals/fa/da/ac/fadaaccbe42be76393b341017b735367.gif">
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=akshatjain2003&label=Profile%20views&color=0e75b6&style=flat" alt="akshatjain2003" /> </p>
+# Hi, I'm Akshat Jain
 
-<p align="left"> <a href="https://twitter.com/" target="blank"><img src="https://img.shields.io/twitter/follow/?logo=twitter&style=for-the-badge" alt="" /></a> </p>
+I'm a data engineer in Delhi NCR, India. I build and run data pipelines with Python, SQL, PySpark and AWS, and I care most about whether the numbers that come out are right.
 
-- 🌱 I’m currently learning **Flutter, Firebase, React**
+At ZS Associates I work on around 200 production pipelines for a US-based pharma client, and have maintained about 70 of them myself. I'm open to data engineering roles in India and abroad.
 
-- 📫 How to reach me **akshatjainofficial20@gmail.com**
+[LinkedIn](https://www.linkedin.com/in/akshat-jain-7ba680253) · [Email](mailto:akshatjainofficial20@gmail.com)
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/www.linkedin.com/in/akshat-jain-7ba680253" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="www.linkedin.com/in/akshat-jain-7ba680253" height="30" width="40" /></a>
-<a href="https://instagram.com/https://www.instagram.com/akki.jain/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="https://www.instagram.com/akki.jain/" height="30" width="40" /></a>
-</p>
+## Projects
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://dart.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/dartlang/dartlang-icon.svg" alt="dart" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> </p>
+### [Payments CDC lakehouse](https://github.com/Akshatjain2003/payments-cdc-lakehouse)
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=akshatjain2003&show_icons=true&locale=en&layout=compact" alt="akshatjain2003" /></p>
+A live copy of a payments database in a lakehouse, where the money adds up in every version a reader can see, even while the pipeline is being killed.
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=akshatjain2003&show_icons=true&locale=en" alt="akshatjain2003" /></p>
+- In the latest full test run, it captured 55,514 transactions while processes were killed on purpose. The books balanced in all 28 published versions.
+- The final state matched the source database across 110,033 rows, with no differences.
+- The data is synthetic, and everything runs on a laptop with Docker.
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=akshatjain2003&" alt="akshatjain2003" /></p>
+`Postgres` `Debezium` `Kafka` `Spark` `Iceberg` `dbt` `Docker`
+
+### [NYC taxi lakehouse pipeline](https://github.com/Akshatjain2003/nyc-taxi-lakehouse-pipeline)
+
+A batch pipeline that turns raw New York taxi trip files into clean, tested tables ready for a dashboard.
+
+- It processes 9.55 million trips (January to March 2024) in 3.6 minutes on 4 cores.
+- 348K bad rows (3.6%) went to a quarantine table, each with the reason it failed.
+- Rerunning a month replaces it instead of adding duplicates, and a test proves it.
+
+`PySpark` `Delta Lake` `Airflow` `pytest` `GitHub Actions`
+
+## Some of my work at ZS
+
+- **Patient marketing dashboard:** moved about 80 web analytics tables across 4 brands from full to incremental loads, and corrected how the dashboard's percentages were calculated.
+- **CRM integrations:** built 5 pipelines that load validated files from S3 into Veeva CRM through Amazon AppFlow, with the flows defined in Terraform.
+- **Data quality dashboard:** built the data model and the Tableau dashboard that bring together data quality results, pipeline performance and vendor file deliveries.
+- **Data recovery:** traced a backup error that had doubled 11 months of history in 4 pipelines, and restored more than 550K rows.
+
+## Tools I use
+
+- **Languages:** Python, SQL, PySpark
+- **Data engineering:** AWS Glue, Databricks, Delta Lake, Airflow
+- **Cloud:** S3, Athena, AppFlow, Lake Formation, CloudWatch
+- **Quality, BI and DevOps:** pytest, Tableau, Terraform, GitHub Actions
+- **In my own projects:** Kafka, Debezium, Iceberg, dbt, Docker
+
+## Education
+
+B.Tech in Computer Science and Engineering, SRM Institute of Science and Technology, Delhi NCR (2021 – 2025), CGPA 9.4/10.
+
+Databricks Academy accreditations: Generative AI Fundamentals and AI Agent Fundamentals (July 2026).
